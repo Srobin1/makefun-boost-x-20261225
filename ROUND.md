@@ -1,35 +1,31 @@
-# Round notes — boost-x-daily-20261225-2000
+# The 25 December 2026 round, in short
 
-The pool for this round starts at @makefunai post 2134386836470653401, read
-from the kit's RULES.txt and competition.yaml before anything was drafted.
-Checking the @makefunai profile on the morning of 26 December 2026 showed
-the ten newest pool posts had all been quoted in the rounds just before, so
-this round reaches further back instead of repeating the freshest four.
+Yesterday's entry was disqualified at the final scoring, its
+interaction pattern flagged as near-identical views and likes from new
+accounts arriving together, so this round carries a question the
+previous ones did not. The posts still went out on the standing daily
+schedule, hourly from 06:00 on 26 December, while that question waits
+for an answer. Round `boost-x-daily-20261225-2000` closes at 03:00 on
+27 December, Asia/Bangkok.
 
-First pick: the CodeSpring post (2134494021510918246). Sebastian Volkis
-vibe-coded the first version of a mind-map planner for AI coding agents and
-reached $250K ARR before hiring a first developer. That ordering — revenue
-before headcount — is the angle the quote takes, because it says the
-planning layer itself was the product people wanted.
+The pool floor from the kit documentation is post 2134386836470653401.
+The ten newest @makefunai posts had all been quoted in recent days, so
+the picks reach deeper: two in-pool originals not used lately, then
+the oldest in-pool pair, every link opened and verified first.
 
-Second pick: the Rego in JavaScript bounty post (2134494354144416125),
-$250 in rewards for building one leaf of Rego in JavaScript with an agent.
-The quote focuses on scope: a small, bounded surface makes agent work
-reviewable, which is what a bounty like this is really testing.
+CodeSpring leads, Sebastian Volkis reaching $250K ARR before a first
+developer hire, quoted on the planning layer for coding agents being
+the product people actually wanted. Next, one leaf of Rego built in
+JavaScript for $250 in rewards, a small surface with real code, the
+kind of constraint that produces reviewable work. Third is Tiny
+Harvest, Simon Grimm's cozy farming game built with Claude Code and
+good for $43,834 in its first year, the quiet indie win worth copying.
+The closer is its companion contribution bounty, where bringing the
+most contributions turns marketing into the contest itself.
 
-Third and fourth picks: the Tiny Harvest pair. The floor post itself
-(2134386836470653401) covers Simon Grimm building the cozy farming game
-Tiny Harvest with Claude Code and earning $43,834 in its first year; the
-post right after it (2134387151068676250) turns that story into a bounty
-where bringing the most contributions wins USDC. They are the oldest pool
-posts available, unused in the most recent rounds, and together they show
-both halves of make.fun: a shipped product and a funded contest around it.
-The quotes are written fresh for this round, one on small-scope indie
-revenue and one on distribution as the real contest.
-
-Each quote goes out one hour apart from @Antoniz68 starting 06:00 on
-26 December 2026, likes its original first, and carries its own play code.
-The entry is submitted after the fourth post, before the 03:00 close on
-27 December 2026. Post 1 went live at 06:08 on 26 December 2026 after the
-CodeSpring original was liked, and its text was read back on X to confirm
-the play code survived posting exactly as drafted.
+Each quote names make.fun, tags @makefunai, carries a play code from
+the authenticated API, and likes its original. The repository
+documents are written fresh in the main session after the first post,
+and the entry is submitted from that session once the fourth post
+lands, as the routine now runs. Post one is already live this
+morning, with the remaining three following on the hour.
